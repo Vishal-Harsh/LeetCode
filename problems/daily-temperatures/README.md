@@ -1,0 +1,2 @@
+- **Core approach**: Maintains a monotonic decreasing stack of indices; when a warmer day is found, pops earlier colder days and fills in the day difference.
+- **Key edge cases**: Strictly decreasing temperatures (stack grows to n, all answers remain 0) and maximum temperature on the last day (no pops for that index, stack retains it).
