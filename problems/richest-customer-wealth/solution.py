@@ -1,3 +1,5 @@
+import builtins
+
 class Solution:
-    def maximumWealth(self, accounts: List[List[int]]) -> int:
+    def maximumWealth(self, accounts: builtins.list[builtins.list[int]]) -> int:
         return max(sum(row) for row in accounts)
