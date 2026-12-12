@@ -1,0 +1,2 @@
+- Use base-26 conversion with a 1-indexed adjustment (subtract 1 before taking mod/differentiation).
+- Key edge case: When columnNumber is a multiple of 26 (like 26, 26*26, etc.), subtracting 1 ensures correct character placement.
