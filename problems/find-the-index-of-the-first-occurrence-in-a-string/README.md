@@ -1,0 +1,2 @@
+- **Core approach**: Delegate to Python's built-in `str.find` after handling the empty needle edge case.
+- **Edge cases**: Empty `needle` returns 0 per problem spec; no match returns -1.
