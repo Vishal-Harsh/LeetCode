@@ -1,0 +1,2 @@
+- **Core**: Cycles sort so that nums[i] == i+1 when possible; first mismatch gives answer.
+- **Edge cases**: All positives present → return n+1; duplicates/out-of-range ignored via bounds check.
