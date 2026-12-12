@@ -1,0 +1,2 @@
+- **Core approach**: Binary search the banana-eating speed `k` between `1` and `max(piles)`, checking the total hours required via ceiling sum of each pile divided by speed.
+- **Key edge cases**: Only one pile with one banana (requires speed `1`); and when `sum(piles)` equals `h` (minimum speed `1` works).
