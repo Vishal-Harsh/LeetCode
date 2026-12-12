@@ -1,0 +1,2 @@
+- **Core approach:** Use a stack to simulate removal; when a character matches the top, pop it (removing the duplicate pair); otherwise, push it.
+- **Key edge cases:** Empty string, all same characters (e.g., "aaaa" → ""), alternating characters (e.g., "abba" → "").
