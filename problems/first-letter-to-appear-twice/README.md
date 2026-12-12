@@ -1,2 +1,2 @@
-- Core approach: Use a set to track seen characters; return the first character that is already in the set.
-- Key edge cases: None specific beyond standard strings, as the problem guarantees a duplicate exists.
+- **Core approach**: Use a hash set to track seen characters; return the first character already in the set.
+- **Edge cases**: None explicitly needed as the problem guarantees a repeat within the string; the fallback `return ''` is purely for type safety.
