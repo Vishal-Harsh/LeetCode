@@ -1,0 +1,2 @@
+- **Core approach**: Sort prices and discounts in descending order so the largest discounts apply to the most expensive items; compute discounted totals, then add the remaining full-priced items.
+- **Key edge cases**: When `len(discounts) >= len(prices)`, the second loop is skipped; when `len(prices) == 0`, price total is 0.
