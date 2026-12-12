@@ -1,2 +1,2 @@
-- Core approach: Compute cumulative sum in-place into a result list, where each element is the sum of all previous elements plus the current one.
-- Key edge cases: Empty input (returns empty list), single-element input (returns the element itself).
+- Use in-place accumulation: each element adds previous running sum (stored in nums[i-1])
+- Assumes len(nums) >= 1; empty list handled gracefully by loop not executing
