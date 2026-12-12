@@ -1,16 +1,2 @@
-- **Core Approach**: The optimal solution is to multiply the two largest elements minus one each, so we find the top two largest values.
-- **Key Edge Cases**: Ensure at least two elements exist; handle cases where the maximum appears twice (both can be used).
-
-**Better optimized clean code**:
-```python
-class Solution:
-    def maxProduct(self, nums: List[int]) -> int:
-        max1 = max2 = float('-inf')
-        for n in nums:
-            if n > max1:
-                max2 = max1
-                max1 = n
-            elif n > max2:
-                max2 = n
-        return (max1 - 1) * (max2 - 1)
-```
+- **Core approach:** Track the two largest elements in a single pass, then compute the product of (a-1)(b-1).
+- **Edge cases:** Minimum array size is 2 as per constraints; all values are >= 2 so subtraction is valid; no need to handle negative or zero values.
