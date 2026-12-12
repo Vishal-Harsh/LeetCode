@@ -1,5 +1,2 @@
-- **Core approach**: Uses a hash map to track previously seen numbers and their indices. For each element, checks if its complement (target - x) already exists in the map.
-- **Key edge cases**: 
-  - Guarantees exactly one valid pair as per problem constraints.
-  - Returns empty list if no pair is found (graceful failure).
-  - Handles duplicate values correctly by storing the most recent index.
+- **Core Approach**: Hash map to store previously seen numbers and their indices; for each number, check if its complement (target - current) exists.
+- **Key Edge Cases**: Assumes exactly one valid solution per problem constraints; if no solution exists, returns [-1].
