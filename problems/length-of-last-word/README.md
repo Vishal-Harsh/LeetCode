@@ -1,2 +1,2 @@
-- Core: Strip trailing spaces, split by space, take last token.
-- Edge: Empty/whitespace-only string returns 0.
+- **Core approach:** Split the string by whitespace to get a list of words, then return the length of the last word.
+- **Key edge cases:** Handles multiple spaces, leading/trailing spaces, and empty strings efficiently.
