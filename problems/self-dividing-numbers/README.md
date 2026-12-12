@@ -1,0 +1,2 @@
+- Core approach: Iterate from left to right; for each number, check if every digit divides the number evenly and no digit is zero.
+- Key edge cases: Digits must not be zero (division by zero guarded); single-digit numbers 1-9 are self-dividing.
