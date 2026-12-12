@@ -1,2 +1,2 @@
-- Core approach: Iterate through the string, tracking the current consecutive character count and updating the maximum when a longer streak is found.
-- Key edge cases: Single character string (returns 1), empty string (returns 0).
+- **Core approach**: Iterate through the string once, maintaining a running count of consecutive identical characters and updating the maximum power seen.
+- **Edge cases**: Handles single-character input (returns 1) and cases with no consecutive identical characters (returns 1).
