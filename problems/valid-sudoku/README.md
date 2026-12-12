@@ -1,0 +1,2 @@
+- **Core approach**: Use three sets (one per row, column, and 3x3 box) to track seen digits in a single traversal of the board. If any digit is encountered again in its row, column, or box, return False.
+- **Key edge cases**: Empty cells ('.') are skipped; duplicate digits in wrong/void sections are detected correctly; only '1'-'9' are considered valid digits.
