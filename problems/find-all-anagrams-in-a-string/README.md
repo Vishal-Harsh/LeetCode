@@ -1,0 +1,2 @@
+- **Core Approach**: Use a sliding window of size `len(p)` and maintain character counts using dictionaries (or `Counter`) to efficiently check for anagram matches.
+- **Edge Cases**: Handle the case where `len(s) < len(p)` by returning an empty list immediately.
