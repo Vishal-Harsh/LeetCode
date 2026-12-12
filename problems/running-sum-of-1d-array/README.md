@@ -1,0 +1,2 @@
+- Core approach: Compute cumulative sum in-place into a result list, where each element is the sum of all previous elements plus the current one.
+- Key edge cases: Empty input (returns empty list), single-element input (returns the element itself).
