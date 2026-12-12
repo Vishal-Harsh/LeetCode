@@ -1,2 +1,2 @@
-- **Core approach:** Two pointers moving inward; swap only when both pointers land on letters.
-- **Key edge cases:** Non-letter characters are skipped in place; already-sorted letter sequences remain unchanged; single-character inputs return unchanged.
+- **Core approach**: Two-pointer technique scanning from both ends inward; swap only when both pointers point to letters.
+- **Key edge cases**: Strings with no letters return unchanged; punctuation/symbols remain in their original positions; single-character strings return immediately.
