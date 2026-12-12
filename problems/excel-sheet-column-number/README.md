@@ -1,0 +1,2 @@
+- Treats the column title as a base-26 number where A=1, ..., Z=26, computed digit-by-digit via accumulation.
+- No leading-zero issue exists in this encoding; strings are validated to only contain A-Z by problem constraints.
