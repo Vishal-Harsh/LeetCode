@@ -1,7 +1,7 @@
 class Solution:
     def findMaxConsecutiveOnes(self, nums: List[int]) -> int:
-        count = max_ones = 0
-        for num in nums:
-            count = count + 1 if num == 1 else 0
-            max_ones = max(max_ones, count)
+        max_ones = current = 0
+        for n in nums:
+            current = current + 1 if n == 1 else 0
+            max_ones = max(max_ones, current)
         return max_ones
