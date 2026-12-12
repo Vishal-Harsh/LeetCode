@@ -1,2 +1,5 @@
-- **Core approach:** Use a stack to track unmatched opening brackets; pop and validate whenever a closing bracket is encountered.
-- **Key edge cases:** Mismatched brackets, unmatched openers at end, closer before opener (empty stack check).
+- **Core Approach**: Uses a stack to track opening brackets; popping and comparing with corresponding closing brackets ensures proper nesting order.
+- **Key Edge Cases**: 
+  - Mismatched brackets (e.g., "([)]")
+  - Extra closing brackets with empty stack
+  - Extra opening brackets remaining in stack at end
