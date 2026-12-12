@@ -1,0 +1,2 @@
+- **Core approach**: Two-pointer technique; a 'write' pointer tracks where to place the next unique element, comparing each read element against the previous.
+- **Edge cases**: Empty array returns 0; single element array skips the loop and returns 1.
