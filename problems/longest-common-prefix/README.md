@@ -1,3 +1,2 @@
-- Compare the first string's characters against all others slice-wise
-- Early exit on first mismatch by returning substring of first string
-- Handles empty list and empty string cases
+- **Core approach**: Iterate character-by-character over the first string; for each index check that all other strings have the same char at that position (or that index is out of bounds). Stop at the first mismatch and return the prefix built so far.
+- **Key edge cases**: Empty input list returns `''`; if any string is shorter than the current index, we stop; if there is only one string, we return the whole string.
