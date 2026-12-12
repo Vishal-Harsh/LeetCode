@@ -1,0 +1,2 @@
+- **Core approach:** Use sets to record indices of rows and columns containing zeros, then apply zeroes in separate passes to avoid duplicate work.
+- **Key edge cases:** Empty matrix, single row/column, and all-zero matrices are handled naturally by set union of indices.
