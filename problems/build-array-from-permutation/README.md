@@ -1,0 +1,2 @@
+- Uses a list comprehension to construct the result directly from the source array via mapped indices.
+- Assumes array elements are valid indices for this LeetCode constraint.
