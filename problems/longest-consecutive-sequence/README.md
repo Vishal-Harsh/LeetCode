@@ -1,3 +1,2 @@
-• **Core approach**: Use a hash set for O(1) lookups. For each number, only start a sequence if `num-1` is absent (i.e., `num` is the smallest in its chain). Then extend forward by incrementing until the consecutive run breaks.
-
-• **Key edge cases**: Empty input returns 0. Duplicates are handled naturally by the set. Non-consecutive gaps are skipped correctly because the outer loop only initiates from sequence starts.
+- **Core approach:** Convert the list to a set for O(1) membership checks. Iterate through each number; if it is the start of a consecutive sequence (n-1 not in set), traverse upward to find the chain length, updating the maximum.
+- **Key edge cases:** Empty input returns 0; duplicate numbers are ignored due to set conversion; non-consecutive numbers reset the chain implicitly by only starting from sequence heads.
