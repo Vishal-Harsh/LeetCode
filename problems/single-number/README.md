@@ -1,0 +1,2 @@
+- **Core Approach**: Use Bitwise XOR. XORing identical numbers cancels them out (a ^ a = 0), leaving only the unique number.
+- **Key Edge Cases**: None specific; algorithm handles any valid input size.
