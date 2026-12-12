@@ -1,2 +1,5 @@
-- **Core approach**: Single-pass hash map. For each element, check if its complement (target - x) has already been seen; if so, return the indices. Otherwise, store the current element and its index.
-- **Key edge cases**: The problem guarantees a unique solution, so no special handling for duplicates or no-solution is required. The original code returns `[-1]` for no-solution, but the problem contract ensures a valid answer exists.
+- **Core approach**: Uses a hash map to track previously seen numbers and their indices. For each element, checks if its complement (target - x) already exists in the map.
+- **Key edge cases**: 
+  - Guarantees exactly one valid pair as per problem constraints.
+  - Returns empty list if no pair is found (graceful failure).
+  - Handles duplicate values correctly by storing the most recent index.
