@@ -1,2 +1,2 @@
-- **Core approach**: Precompute prefix sums where `prefix[i]` holds the sum of the first `i` elements. Query in O(1) via `prefix[right+1] - prefix[left]`.
-- **Key edge cases**: None (handles single element, full range, and arbitrary subranges correctly).
+- **Core approach**: Use prefix sums to enable O(1) range sum queries after O(n) preprocessing.
+- **Key edge cases**: Empty `nums` list (handled gracefully); single-element ranges; `left == right`.
