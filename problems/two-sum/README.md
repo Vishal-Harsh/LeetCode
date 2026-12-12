@@ -1,2 +1,2 @@
-- **Core Approach**: Use a hash map to store complements; for each number, check if the complement (target - x) has already been seen.
-- **Key Edge Cases**: If no pair is found, the loop exhausts `nums` and implicitly raises an exception (or returns `None`); assumed problem guarantees a valid solution.
+- **Core approach**: Single-pass hash map. For each element, check if its complement (target - x) has already been seen; if so, return the indices. Otherwise, store the current element and its index.
+- **Key edge cases**: The problem guarantees a unique solution, so no special handling for duplicates or no-solution is required. The original code returns `[-1]` for no-solution, but the problem contract ensures a valid answer exists.
