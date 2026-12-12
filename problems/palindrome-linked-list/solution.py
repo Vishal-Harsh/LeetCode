@@ -1,28 +1,29 @@
 class Solution:
-    def isPalindrome(self, head) -> bool:
+    def isPalindrome(self, head: ListNode | None) -> bool:
         if not head or not head.next:
             return True
 
         # Find middle node
-        slow, fast = head, head
+        slow, fast = head, head.next
         while fast and fast.next:
             slow = slow.next
             fast = fast.next.next
 
         # Reverse second half
-        prev = None
-        while slow:
-            nxt = slow.next
-            slow.next = prev
-            prev = slow
-            slow = nxt
+        prev = slow.next
+        slow.next = None
+        second_list = []
+        while prev:
+            second_list.append(prev.val)
+            prev = prev.next
+        second_list.reverse()
 
-        # Compare first and second halves
-        left, right = head, prev
-        while right:
-            if left.val != right.val:
-                return False
-            left = left.next
-            right = right.next
+        # Compare
+        temp = head
+        val_list = []
+        while temp:
+            val_list.append(temp.val)
+            temp = temp.next
 
-        return True
+        first_half = val_list[:len(val_list)//2 + 1 if len(val_list) % 2 == 0 else len(val_list)//2 + 1]
+        return first_half == second_list
