@@ -1,0 +1,2 @@
+- **Core approach:** Three-pointer technique: `p0` tracks the boundary of 0s, `p2` tracks the boundary of 2s; swap elements to place 0s at the front and 2s at the end.
+- **Edge cases:** All same colors, empty/reversed arrays handled by pointer bounds.
