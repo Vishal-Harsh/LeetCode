@@ -1,0 +1,2 @@
+- **Core approach**: Uses digital root formula: digital root of n = 9 if n>0 and n%9==0, else 1+(n-1)%9 for n>0, else 0. Equivalent to mapping n to 1+(n-1)%9 for positive numbers, which naturally handles the 9 case.
+- **Key edge cases**: num=0 returns 0; multiples of 9 (e.g., 9, 18, 27) correctly return 9; single-digit numbers return themselves.
