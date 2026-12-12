@@ -1,0 +1,2 @@
+- **Core approach**: Binary search over `[0, x]` to find the largest integer `mid` such that `mid*mid <= x`.
+- **Key edge cases**: Handles `x = 0` (returns 0) and `x = 1` (returns 1) correctly; avoids floating-point by using integer arithmetic.
