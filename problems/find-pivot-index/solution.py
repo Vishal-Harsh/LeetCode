@@ -1,8 +1,13 @@
+from typing import List
+
 class Solution:
     def pivotIndex(self, nums: List[int]) -> int:
-        left_sum = right_sum = 0
-        for i in range(len(nums) - 1, -1, -1):
-            if right_sum == left_sum:
+        total = sum(nums)
+        left_sum = 0
+        
+        for i, num in enumerate(nums):
+            if left_sum == total - left_sum - num:
                 return i
-            right_sum += nums[i]
+            left_sum += num
+        
         return -1
