@@ -1,0 +1,2 @@
+- Core approach: For each digit, compute the minimum rotations from the previous digit (either clockwise or counter-clockwise) and accumulate the total.
+- Key edge cases: Handled by using `min(diff, 10 - diff)` to determine the shortest rotational path between consecutive digits.
