@@ -1,0 +1,3 @@
+- **Core Approach**: Uses recursion to compare heads of the lists and attach the smaller node to the front of the merged list, continuing recursively on the remainder.
+- **Key Edge Cases**: Handles null inputs upfront; avoids dummy node overhead.
+- **Note**: Recursion may cause stack overflow for very long lists (e.g., >10,000 nodes); the original iterative solution is generally preferred for production-use memory safety.
