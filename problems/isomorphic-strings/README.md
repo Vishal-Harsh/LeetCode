@@ -1,0 +1,4 @@
+- **Core Approach**: Maintain two bijection maps (s→t and t→s); verify each character maps consistently in both directions.
+- **Edge Cases**:  
+  - Detects cycles like `'aab' ↔ 'xyz'` early via bidirectional checks.  
+  - Handles single characters and empty strings correctly (default dict behavior matches unmatched pairs).
