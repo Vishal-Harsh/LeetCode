@@ -1,0 +1,2 @@
+- **Core approach:** Kadane's algorithm tracks the maximum sum ending at each position and the overall maximum.
+- **Key edge cases:** Single-element arrays, all negative numbers (handled by initializing both variables to nums[0]).
