@@ -1,0 +1,2 @@
+- **Core approach**: Two-pointer technique exploiting sorted order: narrow the search space by moving `left` up or `right` down based on sum comparison.
+- **Key edge cases**: Input guarantees a unique solution, so loop terminates on match; 1-based indexing required in output.
