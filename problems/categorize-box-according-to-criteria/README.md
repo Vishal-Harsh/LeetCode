@@ -1,0 +1,3 @@
+- Uses direct threshold checks for bulky (any dimension >= 10^4 or volume >= 10^9) and heavy (mass >= 100).
+- Returns a string combining the two flags: Both, Bulky, Heavy, or Neither.
+- Edge cases: any dimension exactly at threshold, zero dimensions (volume 0 → not bulky), mass exactly 100 (treated as heavy).
