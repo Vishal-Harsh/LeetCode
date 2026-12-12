@@ -1,0 +1,2 @@
+- **Core approach**: Use LEFT JOIN Customers to Orders on customer ID, then filter rows where Orders side is NULL to find customers with no orders.
+- **Edge cases**: Handles customers with zero orders correctly; no special edge cases beyond empty tables (returns empty set if no unmatched customers).
