@@ -1,0 +1,2 @@
+- **Core approach**: Iteratively build each row of Pascal's triangle from the previous one, where each interior element is the sum of the two elements above it.
+- **Key edge cases**: rowIndex = 0 returns [1]; rowIndex = 1 returns [1, 1].
