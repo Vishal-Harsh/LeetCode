@@ -1,0 +1,2 @@
+- **Core approach**: With frogs filling every other stone, the largest single jump is the max distance between stones two positions apart (stones[i] - stones[i-2]).
+- **Key edge cases**: Array length 2 — the only possible jump is stones[1]-stones[0].
