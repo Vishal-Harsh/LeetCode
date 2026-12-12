@@ -1,0 +1,2 @@
+- Core approach: Use fast/slow pointers to find midpoint, reverse second half, compare with first half.
+- Key edge cases: Empty list and single-node list handled early; even/odd lengths handled naturally by reversal logic.
