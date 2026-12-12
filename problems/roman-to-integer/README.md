@@ -1,0 +1,2 @@
+- **Core approach**: Iterate through the string; if current value is less than the next, subtract it (handles subtraction rule like 'IV' = 4), otherwise add it.
+- **Key edge cases**: Handles all valid Roman numeral combinations including consecutive equal characters and valid subtraction pairs properly.
