@@ -1,2 +1,2 @@
-- **Core approach**: Use a stack to track opening brackets; for each closing bracket, verify it matches the most recent unmatched opener.
-- **Key edge cases**: Empty string (returns True via `not stack`), immediate closing bracket with empty stack (returns False immediately), unmatched bracket type mismatch, and leftover opening brackets at end (handled by returning `not stack`).
+- **Core approach:** Use a stack to track unmatched opening brackets; pop and validate whenever a closing bracket is encountered.
+- **Key edge cases:** Mismatched brackets, unmatched openers at end, closer before opener (empty stack check).
