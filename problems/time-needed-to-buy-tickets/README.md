@@ -1,2 +1,2 @@
-- **Core approach**: Simulate the circular queue of shareholders; dequeue, buy one ticket, re-enqueue if still owes; count steps until index k reaches 0 tickets.
-- **Edge cases**: k is last person in queue; all values are 1 (queue drains quickly); large n and k near n.
+- **Core approach**: Simulate queue of indices, decrement front each turn, re-enqueue if tickets remain
+- **Key edge cases**: Stops exactly when person[k] reaches 0; handles variable ticket counts correctly
