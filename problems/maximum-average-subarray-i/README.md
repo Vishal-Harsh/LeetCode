@@ -1,0 +1,2 @@
+- **Core approach**: Sliding window of size `k`; maintain running sum, update max each step.
+- **Key edge cases**: Array length equals `k` (one window only); large negatives handled via proper max tracking (not hardcoded `-100000`).
