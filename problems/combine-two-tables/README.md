@@ -1,0 +1,2 @@
+- **Core Approach**: Perform a LEFT JOIN from the `Person` table to the `Address` table on `personId` to ensure all persons are included, even without matching address records.
+- **Edge Cases**: Handles cases where a person has no corresponding address entry by returning NULL for city and state fields.
