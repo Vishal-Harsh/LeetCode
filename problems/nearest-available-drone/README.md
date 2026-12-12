@@ -1,0 +1,2 @@
+- **Core approach**: Iterate over all drones, compute Manhattan distance to target; keep the nearest one within range (distance <= radius).
+- **Key edge cases**: If no drone is in range, return -1; use strict `<` for updates to keep the first nearest drone if ties occur.
