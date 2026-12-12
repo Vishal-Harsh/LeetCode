@@ -1,0 +1,2 @@
+- Core approach: Use Python's built-in reverse method to modify the list in place.
+- Key edge cases: Handles empty lists and single-character strings correctly by no-op.
