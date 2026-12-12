@@ -1,0 +1,2 @@
+- **Core approach**: Use two stacks `s1` (for push) and `s2` (for pop); transfer from `s1` to `s2` only when `s2` is empty to maintain FIFO order.
+- **Edge cases**: Handle empty queue in `empty()`, and ensure `pop`/`peek` transfer elements from `s1` to `s2` before accessing `s2`.
