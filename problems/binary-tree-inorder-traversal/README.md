@@ -1,2 +1,2 @@
-- **Core Approach**: Standard recursive DFS inorder traversal (left → root → right).
-- **Edge Cases**: Empty tree (returns []); single node; deeply skewed trees (handled by recursion limit, not an issue for typical input sizes).
+- **Core approach**: Recursive DFS traversing left subtree, visiting node, then right subtree to achieve inorder order.
+- **Key edge cases**: Empty tree (returns []), single node, unbalanced/skewed trees handled naturally by recursion.
