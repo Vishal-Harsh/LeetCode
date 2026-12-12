@@ -4,6 +4,4 @@ class Solution:
         for ch in t:
             if i < len(s) and s[i] == ch:
                 i += 1
-                if i == len(s):
-                    return True
         return i == len(s)
