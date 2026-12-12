@@ -1,8 +1,2 @@
-## Core Approach
-- Track loss counts for each player using a dictionary.
-- Winners start at zero losses; losers get incremented.
-- Partition players with 0 or 1 loss and sort by player ID.
-
-## Edge Cases
-- Winners only appear in wins → initialized to 0 losses.
-- Players with 2+ losses are excluded from output.
+• **Core approach**: Use a hash map to count losses per player. Winners in any match remain with 0 losses unless they also lost elsewhere. Players with exactly 0 losses go to the first list, those with exactly 1 go to the second.
+• **Edge cases**: All of a player's matches may be wins (tracked with 0 losses), or they may appear only as losers. Sorting ensures outputs are in ascending order as required.
