@@ -1,0 +1,2 @@
+- **Core approach:** Single post-order DFS that returns subtree height; propagates `−1` upward as a sentinel to short-circuit when imbalance is detected, avoiding redundant calls.
+- **Edge cases:** Empty tree (returns `True`), single node (balanced), and trees where imbalance manifests deep in one subtree — handled by early `−1` return skipping the other branch.
