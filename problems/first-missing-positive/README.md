@@ -1,2 +1,2 @@
-- **Core approach**: Place all numbers in a hash set; iterate from 1 upward and return the first number not in the set.
-- **Key edge cases**: All positives present (returns n+1); negatives or zeros present (ignored by the set).
+- **Core approach**: Convert `nums` to a set for O(1) lookups; iterate from 1 upward until the first missing positive is found.
+- **Key edge cases**: Empty list (returns 1); duplicates or negatives are harmless due to set membership; range bounded by `len(nums)+2` ensures correctness.
