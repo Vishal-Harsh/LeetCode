@@ -1,0 +1,2 @@
+- Approach: Rotate the 90-degree clockwise by transposing the matrix (swapping rows and columns) and then reversing each row.
+- Edge Cases: Single-element matrix (no change); works correctly for all valid square n x n inputs.
