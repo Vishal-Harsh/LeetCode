@@ -1,10 +1,9 @@
 class Solution:
-    def reverseList(self, head: 'ListNode') -> 'ListNode':
-        prev = None
-        curr = head
-        while curr:
-            nxt = curr.next  # Save next node
-            curr.next = prev  # Reverse the link
-            prev = curr      # Move prev forward
-            curr = nxt       # Move curr forward
+    def reverseList(self, head: ListNode | None) -> ListNode | None:
+        prev, cur = None, head
+        while cur:
+            nxt = cur.next
+            cur.next = prev
+            prev = cur
+            cur = nxt
         return prev
