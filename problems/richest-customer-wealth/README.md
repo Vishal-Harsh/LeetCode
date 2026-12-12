@@ -1,2 +1,7 @@
-- **Core approach:** Compute the total wealth of each customer by summing their account balances, then return the maximum.
-- **Edge cases:** Since the problem guarantees at least one account with positive wealth, we can safely use the built-in max on a generator without initializing a default value. Inputs with a single customer or single account are also handled naturally.
+Approach:
+- Sum wealth per customer using `sum(i)`
+- Track max via `max()`
+
+Edge Cases:
+- Single account with all wealth
+- Multiple accounts with equal max wealth
