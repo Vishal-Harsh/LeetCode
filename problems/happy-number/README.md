@@ -1,0 +1,2 @@
+- Core approach: Track seen numbers in a set; if 1 is reached return True, cycle detection returns False.
+- Edge cases: n=1 returns True immediately; large n converges quickly due to digit-squared reduction.
