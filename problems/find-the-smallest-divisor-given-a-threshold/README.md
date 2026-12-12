@@ -1,0 +1,2 @@
+- Binary search on divisor d; feasible if ceil-sum <= threshold.
+- Edge: lo=1, hi=max(nums) guarantees answer in range.
