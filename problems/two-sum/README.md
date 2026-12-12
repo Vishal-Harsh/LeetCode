@@ -1,4 +1,2 @@
-- **Core Approach**: Brute-force search checking every possible pair (i, j) where i < j.
-- **Key Edge Cases**: 
-  - No solution found: returns NULL with *returnSize = 0.
-  - Large input sizes: May be slow for very large n due to O(n²) complexity.
+- **Core approach**: Use a hash map to store previously seen numbers and their indices. For each number, check if its complement (target - nums[i]) exists in the map.
+- **Key edge cases**: Handles arbitrary input sizes; returns empty list if no valid pair exists (though problem guarantees one).
