@@ -1,0 +1,2 @@
+- **Core approach**: Recursively pick the middle element as the root, then build the left subtree from the left half and the right subtree from the right half of the sorted array.
+- **Edge cases**: Empty array returns `None`; single-element arrays create a node with no children.
