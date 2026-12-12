@@ -1,0 +1,2 @@
+• **Core approach**: Filter numbers within [lower, upper], sort them, then scan for gaps in consecutive values.
+• **Key edge cases**: Empty valid list (return full range), gaps at the start (before first valid), between valid numbers, and at the end (after last valid).
