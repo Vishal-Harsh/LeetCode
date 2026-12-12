@@ -1,0 +1,2 @@
+- **Core approach:** Standard binary search on a sorted array; adjust search bounds based on whether `nums[mid]` is less/greater than `target`.
+- **Key edge cases:** Single-element list, target not present (return -1), empty list (loop condition handles this).
