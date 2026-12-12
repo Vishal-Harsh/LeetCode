@@ -1,10 +1,9 @@
+from typing import List
+
 class Solution:
     def firstMissingPositive(self, nums: List[int]) -> int:
-        nums.sort()
-        expected = 1
-        for num in nums:
-            if num == expected:
-                expected += 1
-            elif num > expected:
-                break
-        return expected
+        s = set(nums)
+        # Search from 1 upward; first missing positive is guaranteed <= n+1
+        for i in range(1, len(nums) + 2):
+            if i not in s:
+                return i
