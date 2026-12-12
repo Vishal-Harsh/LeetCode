@@ -1,0 +1,5 @@
+- **Core approach**: A bishop moves diagonally, so any reachable square must have the same color (parity of row+col) as its starting point. If source and target share the same diagonal, one move suffices; otherwise, two moves are required. If colors differ, -1 is returned.
+- **Key edge cases**: 
+  - `source == target` → return 0 immediately. 
+  - Same diagonal (`abs(sr-tr) == abs(sc-tc)`) → return 1. 
+  - Different-colored squares (`(sr+sc)%2 != (tr+tc)%2`) → unreachable, return -1.
