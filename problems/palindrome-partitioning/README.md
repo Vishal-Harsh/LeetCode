@@ -1,0 +1,3 @@
+- **Core Approach**: Backtracking to generate all palindrome partitions. At each step, try all substrings starting at current index; if palindrome, recurse on remaining suffix.
+- **Optimization**: Pass `s` by reference to avoid repeated string copies. Use `isPalindrome` with two pointers.
+- **Edge Cases**: Single-character string returns one partition. Non-palindromic strings still valid since each char is a palindrome.
