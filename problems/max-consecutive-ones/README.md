@@ -1,2 +1,2 @@
-- **Core approach**: Track the current streak of 1s and update the maximum whenever the streak is incremented; reset streak to 0 on a 0.
-- **Key edge cases**: All zeros (returns 0), single element, all ones.
+- Core approach: Track current consecutive 1s count and update the maximum on each 1.
+- Edge cases: Empty array (returns 0) or no 1s (returns 0) handled correctly.
