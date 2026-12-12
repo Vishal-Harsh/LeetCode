@@ -1,0 +1,2 @@
+- Core approach: iterate 1..n, use `i % 15` to detect FizzBuzz, then `i % 3` and `i % 5` for Fizz/Buzz; else append str(i).
+- Key edge cases: n=0 returns []; multiples of both 3 and 5 are handled first to avoid overwrites.
