@@ -1,0 +1,2 @@
+- **Core approach**: Sliding window of size `k`. Initialize count for the first window, then slide by adding the new character and removing the outgoing one, tracking the max vowel count.
+- **Key edge cases**: When `k == len(s)`, the loop `range(k, len(s))` is empty, so only the initial window is considered. Using a `set` for vowels ensures O(1) membership checks.
