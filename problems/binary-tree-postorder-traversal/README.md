@@ -1,0 +1,2 @@
+- **Core approach**: Iterative traversal using a stack. Visits nodes in root-right-left order, then reverses the result to get left-right-root (postorder).
+- **Key edge cases**: Null root returns empty list; skewed trees handled via stack depth O(n) worst case.
