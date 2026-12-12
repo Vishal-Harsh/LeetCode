@@ -1,7 +1,2 @@
-### Core Approach
-- Sum each customer's assets and track the maximum.
-- Uses generator expression inside `max()` for concise iteration.
-
-### Key Edge Cases
-- Empty input: assumes problem constraints (non-empty accounts).
-- Negative values: handled naturally by `max` and summation.
+- **Core approach:** Compute the total wealth of each customer by summing their account balances, then return the maximum.
+- **Edge cases:** Since the problem guarantees at least one account with positive wealth, we can safely use the built-in max on a generator without initializing a default value. Inputs with a single customer or single account are also handled naturally.
