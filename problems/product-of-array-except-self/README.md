@@ -1,0 +1,2 @@
+- **Core approach**: Count zeros and compute product of non-zero elements. Handle three cases: no zeros (divide total by each element), one zero (only that position gets product), or multiple zeros (all zeros).
+- **Key edge cases**: Single zero produces non-zero only at its position; multiple zeros yield all zeros.
