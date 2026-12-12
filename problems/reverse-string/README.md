@@ -1,2 +1,2 @@
-- Core approach: Use Python's built-in reverse method to modify the list in place.
-- Key edge cases: Handles empty lists and single-character strings correctly by no-op.
+- **Core approach:** Two-pointer technique; swap characters at positions i and j, then move pointers inward until they meet.
+- **Key edge cases:** Empty list or single-element list (loop doesn't execute); even/odd length lists handled naturally by `i < j` condition.
