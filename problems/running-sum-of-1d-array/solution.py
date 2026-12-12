@@ -1,5 +1,5 @@
-def runningSum(nums):
-    cum = [0] * len(nums)
-    for i in range(len(nums)):
-        cum[i] = nums[i] + (cum[i - 1] if i > 0 else 0)
-    return cum
+class Solution:
+    def runningSum(self, nums: List[int]) -> List[int]:
+        for i in range(1, len(nums)):
+            nums[i] += nums[i - 1]
+        return nums
