@@ -1,0 +1,2 @@
+- **Core approach**: Uses a fixed-size array with `front`, `rear`, and `size` pointers; modulo arithmetic wraps indices to create circular behavior.
+- **Edge cases**: Empty queue (`Front`/`Rear` return -1); full queue blocks enqueue; uses `size` counter (not just pointers) to distinguish full vs empty states.
