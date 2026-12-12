@@ -1,0 +1,2 @@
+- **Core Approach**: Iterate through the list, skipping consecutive duplicates by reassigning the `next` pointer.
+- **Key Edge Cases**: Handles empty lists and single-node lists safely using the loop condition.
