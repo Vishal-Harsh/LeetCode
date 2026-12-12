@@ -1,0 +1,5 @@
+- **Core Approach**: For each number, split it into `x` (first `width` digits) and `y` (remaining digits) based on the last digit `width`. Compute `x^y mod (10^9+7)` using Python's built-in `pow` for modular exponentiation and accumulate the sum.
+- **Key Edge Cases**: 
+  - `width = 0`: `x` becomes an empty string (treated as 0), so `0^y` is 0 (unless `y=0`, but `y` is from remaining digits, so `y>=0`; if `y=0`, `0^0` is undefined but in this context `d` would be empty or zero, handled naturally by string logic).
+  - Large `y`: Handled efficiently by modular exponentiation in `pow`.
+  - Single-digit numbers: `d=0`, `s="0"`, so splits work correctly (e.g., `width=1` → `x=0`, `y=0` → `0^0` is edge, but `num` would be like `10` → `d=1`, `width=0` → `x=""` → 0, `y=1` → 0^1=0).
