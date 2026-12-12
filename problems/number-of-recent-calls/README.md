@@ -1,0 +1,2 @@
+- **Core approach**: Use a deque as a sliding window buffer. On each `ping(t)`, remove all timestamps older than `t - 3000` (exclusive), then append `t`. The queue length is the count of pings in the last 3000 ms.
+- **Key edge cases**: Timestamps are non-decreasing; the lower bound `t - 3000` is exclusive, so calls exactly 3000 ms apart are both counted. Initial queue is empty, so the first ping always returns 1.
