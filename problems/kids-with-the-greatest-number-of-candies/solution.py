@@ -1,6 +1,4 @@
-from typing import List
-
 class Solution:
     def kidsWithCandies(self, candies: List[int], extraCandies: int) -> List[bool]:
-        mx = max(candies)
-        return [c + extraCandies >= mx for c in candies]
+        max_c = max(candies)
+        return [c + extraCandies >= max_c for c in candies]
