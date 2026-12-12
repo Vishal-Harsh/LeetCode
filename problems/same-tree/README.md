@@ -1,0 +1,2 @@
+- **Core approach**: Recursive comparison of node values and left/right subtrees.
+- **Edge cases**: Both nodes null (True), only one null (False).
