@@ -1,2 +1,2 @@
-- **Core approach:** Two pointers starting at both ends; skip non-vowels, swap vowels.
-- **Edge cases:** Strings with no vowels, odd-length strings, already-reversed vowel patterns (handled naturally by the swap).
+- **Core approach**: Two-pointer technique. `i` starts from left, `j` from right. Both pointers move inward until they encounter vowels, then swap them.
+- **Key edge cases**: Non-vowel characters are skipped via inner while loops. If `i >= j`, no swap occurs, handling cases where no pair of vowels remains to swap.
