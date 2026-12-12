@@ -1,1 +1,3 @@
-- Precompute prefix sums to enable O(1) range sum queries.\n- Key edge cases: single-element range, full array range.
+- **Core approach**: Precompute a prefix sum array where each element at index `i` stores the sum of all elements from `0` to `i-1`.
+- **Query processing**: The sum of range `[left, right]` is calculated by subtracting `prefix[left]` from `prefix[right + 1]`.
+- **Key edge cases**: Handles single-element ranges and invalid inputs implicitly based on the problem constraints.
