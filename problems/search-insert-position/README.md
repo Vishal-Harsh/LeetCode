@@ -1,2 +1,3 @@
-- **Core Approach**: Binary search to find the first element greater than or equal to the target.
-- **Key Edge Cases**: Handles empty lists, targets smaller than all elements, and targets larger than all elements.
+- **Approach**: Binary search to find the insertion index or exact match
+- **Logic**: Track `left`/`right` pointers; return `mid` on exact match, increment `left` if target is rightward, decrement `right` if target is leftward
+- **Edge cases**: Empty array (0), target smaller than all elements (0), target greater than all elements (len(nums)), duplicate values
