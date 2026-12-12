@@ -1,19 +1,11 @@
-# Number of Steps to Reduce a Number to Zero
-
 ## Approach & Intuition
-The problem requires us to simulate the process of reducing a number to zero by following two rules:
-1. If the number is even, divide it by 2.
-2. If the number is odd, subtract 1.
-
-Each operation counts as one step. We simply iterate until the number becomes zero, applying the appropriate operation and incrementing a step counter.
-
-This approach directly mirrors the problem's description and is intuitive. The key insight is that each iteration either halves the number (when even) or decrements it by 1 (when odd), both of which move us closer to zero.
+The problem requires counting the number of steps to reduce a number to zero. The simplest approach is to repeatedly apply the rules: if the number is odd, subtract 1; if it's even, divide by 2. This can be implemented with a loop that continues until the number becomes zero. Using bitwise operations can optimize the checks for odd/even and perform halving.
 
 ## Complexity Summary
-- **Time Complexity:** O(log n) — The number of divisions by 2 is at most log2(n), and each division is preceded by at most one subtraction. Thus, the total number of steps is bounded by 2 * log2(n), which simplifies to O(log n).
-- **Space Complexity:** O(1) — Only a constant amount of additional space is used (the counter and the input variable itself).
+- **Time Complexity**: O(log n). Each operation either subtracts 1 from an odd number or divides an even number by 2, leading to a logarithmic reduction in the number's value.
+- **Space Complexity**: O(1). The algorithm uses a constant amount of space for variables.
 
 ## Key Edge Cases Handled
-- **num = 0:** The loop does not execute, and the function returns 0 immediately, which is correct since no steps are needed.
-- **Large numbers:** The algorithm handles large numbers efficiently due to the logarithmic time complexity.
-- **Negative numbers:** The problem guarantees `num` is non-negative, so no special handling is required for negative inputs.
+1. **num = 0**: The loop does not execute, and return 0 is correct.
+2. **Negative numbers**: The problem assumes non-negative numbers, so no special handling is needed.
+3. **Large values**: The algorithm efficiently handles large numbers due to the logarithmic time complexity.
