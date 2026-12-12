@@ -1,0 +1,2 @@
+- **Core approach**: Recursive DFS to compute depth as 1 + max(left_depth, right_depth).
+- **Key edge cases**: Handles empty tree (returns 0) and uneven subtrees via max().
