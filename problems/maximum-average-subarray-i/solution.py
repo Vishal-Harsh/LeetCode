@@ -1,10 +1,14 @@
+from typing import List
+
 class Solution:
     def findMaxAverage(self, nums: List[int], k: int) -> float:
-        currentSum = sum(nums[:k])
-        maxSum = currentSum
+        # Initialize with the sum of the first k elements
+        cur_sum = sum(nums[:k])
+        max_avg = cur_sum / k
         
-        for i in range(1, len(nums) - k + 1):
-            currentSum += nums[i + k - 1] - nums[i - 1]
-            maxSum = max(maxSum, currentSum)
+        # Slide the window using a for loop from k to len(nums)-1
+        for i in range(k, len(nums)):
+            cur_sum += nums[i] - nums[i - k]
+            max_avg = max(max_avg, cur_sum / k)
         
-        return maxSum / k
+        return max_avg
