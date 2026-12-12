@@ -1,2 +1,4 @@
-- Core approach: Use fast/slow pointers to find midpoint, reverse second half, compare with first half.
-- Key edge cases: Empty list and single-node list handled early; even/odd lengths handled naturally by reversal logic.
+## Brief Explanation
+
+- **Core Approach**: Use the slow-fast pointer technique to find the midpoint, reverse the second half of the list, then compare the two halves against each other.
+- **Key Edge Cases**: Lists with zero or one node are trivially palindromes (handled upfront).
