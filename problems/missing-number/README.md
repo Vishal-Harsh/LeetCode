@@ -1,0 +1,2 @@
+- **Core Approach**: Calculate the sum of all integers from 0 to n (expected sum), subtract the sum of the input array, and return the difference.
+- **Key Edge Cases**: Handles `0` correctly as it contributes 0 to the sum; no edge case for empty arrays since LeetCode guarantees at least one missing number and an array containing 0 to n-1 unique numbers.
