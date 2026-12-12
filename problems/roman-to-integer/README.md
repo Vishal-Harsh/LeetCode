@@ -1,2 +1,2 @@
-- **Core approach**: Iterate through the string; if current value is less than the next, subtract it (handles subtraction rule like 'IV' = 4), otherwise add it.
-- **Key edge cases**: Handles all valid Roman numeral combinations including consecutive equal characters and valid subtraction pairs properly.
+- **Core Approach**: Iterate characters; subtract current value if it is less than the next (e.g., IV), otherwise add it. This handles both standard and subtractive pairs uniformly.
+- **Key Edge Cases**: Subtractive notation (e.g., 4=IV, 9=IX, 40=XL, 90=XC, 400=CD, 900=CM); the loop now naturally includes the last character, avoiding special-case handling.
