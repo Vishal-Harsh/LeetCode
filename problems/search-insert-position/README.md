@@ -1,0 +1,2 @@
+- **Core Approach**: Binary search to find the first element greater than or equal to the target.
+- **Key Edge Cases**: Handles empty lists, targets smaller than all elements, and targets larger than all elements.
