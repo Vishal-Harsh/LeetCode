@@ -1,0 +1,2 @@
+- **Core approach:** Repeatedly divide `n` by 2, 3, and 5; if the result is 1, `n` is ugly.
+- **Key edge cases:** `n <= 0` is not ugly; numbers with other prime factors reduce to a value greater than 1.
