@@ -1,0 +1,2 @@
+- **Core approach**: Use a sliding window to compute the sum of neighbors in O(n) time instead of O(n * |k|). Initialize the window sum for the first position, then slide the window by removing the leftmost element and adding the new rightmost element.
+- **Key edge cases**: Handle `k = 0` separately (return all zeros). Use modulo arithmetic to wrap around the circular array correctly for both positive and negative `k`.
