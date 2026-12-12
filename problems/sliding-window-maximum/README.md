@@ -1,0 +1,2 @@
+- **Core approach**: Uses a monotonic (decreasing) deque to efficiently track the maximum in each sliding window by maintaining indices in decreasing order of their values.
+- **Key edge cases**: Handles window boundary removal from the front and correctly records results only when the window size is exactly k.
