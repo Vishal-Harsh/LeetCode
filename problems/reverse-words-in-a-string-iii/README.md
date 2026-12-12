@@ -1,2 +1,2 @@
-- **Core approach**: Split the string by spaces, reverse each word, and join them back with spaces.
-- **Key edge cases**: Single word string, string with multiple consecutive spaces (handled by split/join preserving structure if `' '` delimiter; note `split(" ")` preserves empty strings for multiple spaces, which matches problem requirement).
+- **Core Approach:** Split the string by spaces, reverse each word in place, and join them back.
+- **Key Edge Cases:** Handles multiple spaces and empty strings automatically via `split(" ")` and `join`.
