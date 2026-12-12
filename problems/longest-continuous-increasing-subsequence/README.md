@@ -1,0 +1,2 @@
+- Core approach: Traverse the array, tracking the current consecutive increasing length (`cur`). On break, reset `cur` to 1; update `max_len` each step.
+- Edge cases: Handle empty input (return 0); single-element or all-decreasing arrays (max_len stays 1).
