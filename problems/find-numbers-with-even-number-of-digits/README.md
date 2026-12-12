@@ -1,2 +1,2 @@
-- **Core approach:** Convert each number to a string, count digits via length, and sum those with even length.
-- **Key edge cases:** Single-digit numbers (odd), leading zeros not in input, zero itself (1 digit, odd).
+- **Core approach**: Count digits of each number and check parity; use `len(str(x))` for concise digit counting.
+- **Key edge cases**: Handles single-digit numbers correctly (odd digit count → excluded); no special handling needed for zero or negatives in this LeetCode context (inputs are positive integers per problem constraints).
