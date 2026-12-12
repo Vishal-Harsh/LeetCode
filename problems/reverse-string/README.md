@@ -1,2 +1,2 @@
-- **Core approach:** Two-pointer technique; swap characters at positions i and j, then move pointers inward until they meet.
-- **Key edge cases:** Empty list or single-element list (loop doesn't execute); even/odd length lists handled naturally by `i < j` condition.
+- **Core approach**: Two-pointer technique — swap characters from both ends moving toward the center.
+- **Edge cases**: Empty list (len=0 → j=-1, loop never runs) and single-element list (i=0, j=0, loop doesn't run with <).
