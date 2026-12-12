@@ -1,15 +1,17 @@
+from typing import List
+
 class Solution:
     def longestConsecutive(self, nums: List[int]) -> int:
-        nums = set(nums)
-        ans = 0
-        for num in nums:
+        s = set(nums)
+        best = 0
+        for n in s:
             # Only start counting from the beginning of a sequence
-            if num - 1 in nums:
+            if n - 1 in s:
                 continue
+            cur = n
             length = 1
-            curr = num + 1
-            while curr in nums:
+            while cur + 1 in s:
+                cur += 1
                 length += 1
-                curr += 1
-            ans = max(ans, length)
-        return ans
+            best = max(best, length)
+        return best
