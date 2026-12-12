@@ -1,0 +1,2 @@
+- **Core approach**: Use `Counter` to compute frequencies, then sort keys by frequency in descending order and take the top K.
+- **Key edge cases**: Handles duplicates uniformly; tie-breaking during sort is implicit (any order among equal frequencies is acceptable per problem constraints).
