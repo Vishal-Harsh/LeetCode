@@ -1,4 +1,2 @@
-## Brief Explanation
-
-- **Core Approach**: Use the slow-fast pointer technique to find the midpoint, reverse the second half of the list, then compare the two halves against each other.
-- **Key Edge Cases**: Lists with zero or one node are trivially palindromes (handled upfront).
+- Core approach: Uses two pointers to find the middle, reverses the second half, and compares both halves.
+- Key edge cases: Handles empty lists and single-node lists (both return True immediately).
