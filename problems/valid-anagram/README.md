@@ -1,2 +1,2 @@
-1. **Core approach**: Compare character frequencies using a fixed-size integer array for the 26 lowercase letters, incrementing for `s` and decrementing for `t` in a single pass.
-2. **Key edge cases**: - Length mismatch is checked early to return `False` immediately. - Only lowercase English letters are assumed, matching the problem constraints.
+- Core approach: Uses a frequency counter; increments counts for characters in `s`, decrements for `t`, then verifies all counts are zero.
+- Key edge cases: Different string lengths return `False` early; empty strings handled naturally.
