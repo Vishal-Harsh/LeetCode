@@ -1,2 +1,9 @@
-- **Core approach**: Use a hash map to store complements (target - num) and their indices. For each element, check if its complement already exists in the map, returning indices if found.
-- **Key edge cases**: Assumes exactly one solution exists and the same element cannot be used twice (handled naturally by checking map before inserting current element).
+### Core Approach
+- Use a hashmap to store number → index pairs already seen.
+- For each element, check if its complement (target - x) exists in the map.
+- If found, return the stored index and current index.
+
+### Key Edge Cases
+- No valid pair exists: returns empty list (problem guarantees solution, so unreachable in valid inputs).
+- Duplicate values: handled correctly since we store the most recent index.
+- Negative numbers and zeros: handled naturally by integer arithmetic.
