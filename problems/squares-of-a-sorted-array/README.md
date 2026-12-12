@@ -1,0 +1,2 @@
+- **Core approach**: Two pointers from both ends, placing larger squares at the end of result array
+- **Key edge cases**: All positive, all negative, mixed signs, single element, zero values
