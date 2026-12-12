@@ -1,0 +1,2 @@
+- **Core approach**: Two-pointer technique; move pointers inward to find vowels from both ends, then swap.
+- **Key edge cases**: Strings with no vowels; strings with all vowels; single-character strings.
