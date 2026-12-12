@@ -1,0 +1,2 @@
+- Bit-by-bit reversal: extract the least significant bit of n, append to result, shift n right.
+- Edge cases: n can be 0 (all zeros), large values up to 2^32-1; 1 handled by shifting.
