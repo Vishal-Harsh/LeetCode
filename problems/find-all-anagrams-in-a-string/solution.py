@@ -1,0 +1,26 @@
+from typing import List
+
+class Solution:
+    def findAnagrams(self, s: str, p: str) -> List[int]:
+        if len(s) < len(p):
+            return []
+        
+        from collections import Counter
+        p_counter = Counter(p)
+        window_counter = Counter(s[:len(p)])
+        result = []
+        
+        if window_counter == p_counter:
+            result.append(0)
+        
+        for i in range(len(p), len(s)):
+            window_counter[s[i]] += 1
+            left_char = s[i - len(p)]
+            window_counter[left_char] -= 1
+            if window_counter[left_char] == 0:
+                del window_counter[left_char]
+            
+            if window_counter == p_counter:
+                result.append(i - len(p) + 1)
+        
+        return result
