@@ -1,3 +1,2 @@
-- **Core approach**: Precompute a prefix sum array where each element at index `i` stores the sum of all elements from `0` to `i-1`.
-- **Query processing**: The sum of range `[left, right]` is calculated by subtracting `prefix[left]` from `prefix[right + 1]`.
-- **Key edge cases**: Handles single-element ranges and invalid inputs implicitly based on the problem constraints.
+- **Core approach**: Precompute prefix sums where `prefix[i]` holds the sum of the first `i` elements. Query in O(1) via `prefix[right+1] - prefix[left]`.
+- **Key edge cases**: None (handles single element, full range, and arbitrary subranges correctly).
