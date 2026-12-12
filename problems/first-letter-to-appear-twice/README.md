@@ -1,2 +1,2 @@
-- **Core approach**: Use a hash set to track seen characters; return the first character already in the set.
-- **Edge cases**: None explicitly needed as the problem guarantees a repeat within the string; the fallback `return ''` is purely for type safety.
+- **Core approach**: Maintain a set of unique characters seen so far. Return the first character that already exists in the set (i.e., appears twice).
+- **Key edge cases**: Input string guaranteed to have at least one duplicate per problem constraints, so a return is always possible before the end of the loop.
