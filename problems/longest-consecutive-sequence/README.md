@@ -1,0 +1,2 @@
+- **Core approach**: Convert to a hash set for O(1) lookups. Only traverse a sequence if its start is found (`num - 1` missing), ensuring each element contributes only once to traversal cost.
+- **Key edge cases**: Empty or duplicate-heavy input handled naturally by set conversion and start-condition guard.
