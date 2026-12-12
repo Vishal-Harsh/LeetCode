@@ -1,0 +1,2 @@
+- **Core approach**: Compute left and right heights. If equal, tree is complete — return 2^h - 1. Otherwise, recurse on subtrees.
+- **Edge cases**: Empty tree returns 0; single node returns 1; unbalanced trees trigger recursive counting.
