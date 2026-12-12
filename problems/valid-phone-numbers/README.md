@@ -1,0 +1,2 @@
+- **Core approach:** Uses a single grep with a combined regex to match either "(XXX) XXX-XXXX" or "XXX-XXX-XXXX" formats.
+- **Key edge cases:** Ensures exact full-line matching via ^...$ to avoid partial matches on invalid lengths or characters.
