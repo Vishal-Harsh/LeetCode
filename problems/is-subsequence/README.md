@@ -1,2 +1,9 @@
-- **Core approach**: Two-pointer technique; iterate through t and advance the pointer in s only when a match occurs.
-- **Edge cases**: Empty s returns True; if s is longer than t, loop exits early and returns False correctly.
+**Core Approach:**
+- Use two pointers (i for s, j for t).
+- Increment j always; increment i only when characters match.
+- Return True if all chars of s are found in t in order.
+
+**Key Edge Cases:**
+- s is empty → always True (i == 0 == len(s)).
+- t is shorter than s or lacks required chars → correctly returns False.
+- Characters in s appear in t but not in ascending order → pointer logic skips mismatches safely.
