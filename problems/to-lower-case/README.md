@@ -1,0 +1,2 @@
+- Core approach: Utilizes Python's built-in `str.lower()` method to convert all uppercase letters to lowercase.
+- Edge cases: Handles empty strings and non-alphabetic characters effortlessly, as `lower()` leaves them unchanged.
