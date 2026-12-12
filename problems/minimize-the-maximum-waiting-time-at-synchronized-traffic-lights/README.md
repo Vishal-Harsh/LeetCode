@@ -1,0 +1,2 @@
+- **Core Approach**: For each arrival time, compute the remainder `r = t % period`. If `r` is within the red phase (i.e., `r >= max_light`), the wait is `period - r`; track the maximum wait.
+- **Edge Cases**: No arrivals (returns 0), or no red phase (if `max_light == 0`, wait is always 0).
