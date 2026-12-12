@@ -1,2 +1,2 @@
-- **Core approach**: Uses a monotonic (decreasing) deque to efficiently track the maximum in each sliding window by maintaining indices in decreasing order of their values.
-- **Key edge cases**: Handles window boundary removal from the front and correctly records results only when the window size is exactly k.
+- **Core approach**: Use a doubly-ended queue to maintain indices of elements in decreasing order (monotonic decreasing). The front of the deque always holds the index of the current window's maximum.
+- **Edge cases**: When the window slides, remove indices that fall out of the window from the front. Elements smaller than the incoming one are discarded from the back to keep the queue monotonic.
