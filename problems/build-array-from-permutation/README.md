@@ -1,2 +1,2 @@
-- Uses a list comprehension to construct the result directly from the source array via mapped indices.
-- Assumes array elements are valid indices for this LeetCode constraint.
+- **Core approach**: For each index i, use nums[i] as an index to fetch the value, building a new list via list comprehension.
+- **Key edge cases**: None special; the problem guarantees a valid permutation, so all indices are in range.
