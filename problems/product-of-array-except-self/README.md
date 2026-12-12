@@ -1,2 +1,8 @@
-- **Core approach**: Count zeros and compute product of non-zero elements. Handle three cases: no zeros (divide total by each element), one zero (only that position gets product), or multiple zeros (all zeros).
-- **Key edge cases**: Single zero produces non-zero only at its position; multiple zeros yield all zeros.
+- **Core approach**: Compute the total product of all non-zero elements once. Then,
+  - If there are 2 or more zeros, every element will have product 0.
+  - If exactly 1 zero, only the position at that zero receives the product; others receive 0.
+  - If no zeros, divide the total product by each element.
+- **Key edge cases**:
+  - Multiple zeros → all outputs are 0.
+  - Single zero → output is 0 everywhere except at the zero index.
+  - O(n) time and O(1) auxiliary space.
