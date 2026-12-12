@@ -1,0 +1,2 @@
+- **Core Approach:** Use a two-pointer technique where `k` tracks the position to write non-`val` elements, ensuring all valid elements remain contiguous and in original relative order.
+- **Key Edge Cases:** Arrays where all elements are `val` (returns 0), no elements equal to `val` (returns original length), and empty input (returns 0).
