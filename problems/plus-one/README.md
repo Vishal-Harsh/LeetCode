@@ -1,0 +1,2 @@
+- **Core approach**: Iterate from right to left. Increment the first digit < 9 and return; otherwise, set digit to 0 and continue.
+- **Key edge cases**: All digits are 9 (e.g., [9,9] → [1,0,0]), handled by returning [1] + digits after the loop.
