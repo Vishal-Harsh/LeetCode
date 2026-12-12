@@ -1,0 +1,2 @@
+- **Core approach**: Standard binary search where we narrow bounds based on whether `mid` is bad (move `hi` left) or good (move `lo` right), converging on the first bad version.
+- **Key edge cases**: If `n=1`, loop is skipped and `1` is returned; if all are good/bad, boundaries still converge correctly to the first bad.
