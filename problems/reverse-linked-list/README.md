@@ -1,2 +1,2 @@
-- **Core approach**: Iteratively reverse pointers by traversing the list once; each node's `next` is redirected to its predecessor.
-- **Key edge cases**: Works for empty lists (`head is None`) and single-node lists, returning the correct head without special-casing.
+- **Core approach**: Two-pointer in-place reversal: iterate with `prev` and `cur`, flipping each node's `next` pointer.
+- **Key edge cases**: Empty list (`head=None`) returns `None`; single-node lists remain unchanged; typical LeetCode tests for linked lists.
