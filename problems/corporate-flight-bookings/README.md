@@ -1,2 +1,2 @@
-- **Core approach**: Use a difference array to efficiently handle range updates. For each booking [l, r, s], add s to diff[l-1] and subtract s from diff[r].
-- **Key edge cases**: 1-indexed to 0-indexed conversion; final prefix sum must accumulate exactly up to n; slice to exclude extra diff element.
+- Core approach: Use a difference array to mark range updates in O(1) per booking, then compute prefix sums to reconstruct the result.
+- Key edge cases: None specific; the 1-based booking indices are converted to 0-based, and the sentinel at index n ensures correct subtraction bounds.
