@@ -1,2 +1,3 @@
-- **Core approach**: Convert to a hash set for O(1) lookups. Only traverse a sequence if its start is found (`num - 1` missing), ensuring each element contributes only once to traversal cost.
-- **Key edge cases**: Empty or duplicate-heavy input handled naturally by set conversion and start-condition guard.
+• **Core approach**: Use a hash set for O(1) lookups. For each number, only start a sequence if `num-1` is absent (i.e., `num` is the smallest in its chain). Then extend forward by incrementing until the consecutive run breaks.
+
+• **Key edge cases**: Empty input returns 0. Duplicates are handled naturally by the set. Non-consecutive gaps are skipped correctly because the outer loop only initiates from sequence starts.
