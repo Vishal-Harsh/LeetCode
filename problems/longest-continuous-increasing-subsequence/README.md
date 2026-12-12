@@ -1,2 +1,3 @@
-- Core approach: Traverse the array, tracking the current consecutive increasing length (`cur`). On break, reset `cur` to 1; update `max_len` each step.
-- Edge cases: Handle empty input (return 0); single-element or all-decreasing arrays (max_len stays 1).
+
+- **Core approach**: Single-pass scan tracking current streak; update global max on each valid extension or reset on break.
+- **Key edge cases**: Empty array (return 0), single element (return 1), all decreasing (return 1).
