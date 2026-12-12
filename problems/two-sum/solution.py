@@ -1,5 +1,3 @@
-from typing import List
-
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         seen = {}
@@ -8,4 +6,4 @@ class Solution:
             if complement in seen:
                 return [seen[complement], i]
             seen[num] = i
-        return []  # Problem guarantees a unique solution, so this won't be reached
+        return []
