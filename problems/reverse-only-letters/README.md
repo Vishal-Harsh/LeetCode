@@ -1,2 +1,9 @@
-- **Core approach**: Two-pointer technique scanning from both ends inward; swap only when both pointers point to letters.
-- **Key edge cases**: Strings with no letters return unchanged; punctuation/symbols remain in their original positions; single-character strings return immediately.
+### Approach
+- **Two pointers** (`i` from start, `j` from end) identify the next alphabetic characters from each side.
+- Swap them, then move both pointers inward.
+- Non-letter characters are skipped automatically by the inner `while` loops.
+
+### Edge Cases
+- Strings with no letters (all non-alpha): pointers cross without swapping.
+- Single-character or empty strings: loop doesn’t execute.
+- Mixed letters and non-letters: only letters are swapped in reverse order.
