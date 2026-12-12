@@ -1,0 +1,2 @@
+- Core approach: Iterate through the string, tracking the current consecutive character count and updating the maximum when a longer streak is found.
+- Key edge cases: Single character string (returns 1), empty string (returns 0).
