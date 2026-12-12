@@ -1,2 +1,2 @@
-- **Approach**: Uses a stack to maintain expected closing brackets. If a closing bracket has no matching top opening bracket, returns False. Validation completes only if stack is empty.
-- **Edge Cases**: Empty string returns True; unbalanced brackets (e.g., ")(" or "()(["") return False due to stack mismatch or leftover elements.
+- **Core approach**: Use a stack to track opening brackets; for each closing bracket, verify it matches the most recent unmatched opener.
+- **Key edge cases**: Empty string (returns True via `not stack`), immediate closing bracket with empty stack (returns False immediately), unmatched bracket type mismatch, and leftover opening brackets at end (handled by returning `not stack`).
