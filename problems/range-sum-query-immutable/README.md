@@ -1,0 +1,1 @@
+- Precompute prefix sums to enable O(1) range sum queries.\n- Key edge cases: single-element range, full array range.
