@@ -1,2 +1,2 @@
-- Use in-place accumulation: each element adds previous running sum (stored in nums[i-1])
-- Assumes len(nums) >= 1; empty list handled gracefully by loop not executing
+- Core approach: Maintain a running sum and append updated total to result list in a single pass.
+- Key edge cases: Single element array, negative numbers, empty array (returns empty list).
