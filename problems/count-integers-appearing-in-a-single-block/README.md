@@ -1,0 +1,5 @@
+- **Core Approach**: Identify elements that appear in exactly one contiguous block by checking if an element reappears after a different element.
+- **Key Edge Cases**: 
+  - Single element lists always return 1.
+  - Elements appearing in multiple blocks are discarded from the special set.
+  - Adjacent duplicates do not trigger block separation logic.
