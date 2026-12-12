@@ -1,0 +1,2 @@
+- Core: Strip trailing spaces, split by space, take last token.
+- Edge: Empty/whitespace-only string returns 0.
