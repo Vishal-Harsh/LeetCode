@@ -1,0 +1,2 @@
+- **Core Approach**: Convert each ASCII character to its 8-bit binary representation, concatenate them, and check if the resulting string is a palindrome.
+- **Key Edge Cases**: Empty string (returns `True`), single-character input, non-ASCII characters (handled by assuming input is ASCII-only per problem statement).
