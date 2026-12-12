@@ -1,2 +1,2 @@
-- **Core approach**: Two-pointer technique where one pointer scans `t` and the other tracks progress in `s`.
-- **Key edge cases**: Empty substring always returns True; full mismatch handled by loop termination.
+- **Core approach**: Two pointers — iterate through `t`, advance `i` in `s` when characters match, stopping early if all of `s` matched.
+- **Key edge cases**: Empty `s` returns true; `s` longer than `t` returns false; characters in `s` not present in `t` result in false.
