@@ -1,0 +1,2 @@
+• Uses two pointers with length alignment; after traversing both lists, they will meet at the intersection node (or both reach None).
+• Edge cases handled: if either list is empty, return None; if no intersection, both pointers become None and the loop exits correctly.
