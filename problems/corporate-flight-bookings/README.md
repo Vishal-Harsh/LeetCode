@@ -1,2 +1,2 @@
-- **Core approach**: Use a difference array. For each booking [l, r, s], add s at l-1 and subtract s at r (if in bounds), then compute prefix sums to get final seat counts.
-- **Key edge cases**: When r == n, skip the subtraction since it's out of bounds; 1-indexed input converted to 0-indexed internally.
+- **Core approach**: Use a difference array to efficiently handle range updates. For each booking [l, r, s], add s to diff[l-1] and subtract s from diff[r].
+- **Key edge cases**: 1-indexed to 0-indexed conversion; final prefix sum must accumulate exactly up to n; slice to exclude extra diff element.
