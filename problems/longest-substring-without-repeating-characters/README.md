@@ -1,0 +1,2 @@
+- **Core approach**: Sliding window with two pointers (left, right) and a set to track unique characters in the current window.
+- **Key edge cases**: Empty string returns 0; all unique characters returns n; all same characters returns 1.
