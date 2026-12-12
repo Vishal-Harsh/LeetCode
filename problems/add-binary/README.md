@@ -1,2 +1,2 @@
-- **Core approach**: Simulate binary addition by iterating from the least significant bit with a carry, appending result digits to a list for efficient O(1) concatenation via `join` instead of costly string prepending.
-- **Key edge cases**: Handles numbers of different lengths (outer loop condition `i>=0 or j>=0`), and carries overflowing beyond the most significant bit (`or carry` in loop condition).
+- **Core approach:** Convert binary strings to integers, add them, then convert the sum back to a binary string by stripping the '0b' prefix.
+- **Key edge cases:** Handles leading zeros and different-length inputs automatically through integer conversion.
