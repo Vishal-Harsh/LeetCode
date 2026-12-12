@@ -1,2 +1,2 @@
-- **Core approach**: Maintain left_sum and right_sum; compare them at each index i and update sums incrementally while traversing left or right.
-  - **Key edge cases**: Pivot at first or last index; empty list or list with equal distribution; negative numbers are handled naturally by arithmetic comparisons.
+- **Core approach**: Maintain `left_sum` and use `total - left_sum - num` for right sum; check equality at each index.
+- **Key edge cases**: All negative numbers, single element array (index 0 returns 0), no pivot exists (return -1).
