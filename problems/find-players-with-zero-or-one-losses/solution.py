@@ -3,12 +3,10 @@ from collections import defaultdict
 
 class Solution:
     def findWinners(self, matches: List[List[int]]) -> List[List[int]]:
-        loss = defaultdict(int)
-        for winner, loser in matches:
-            if winner not in loss:
-                loss[winner]  # Ensure winner exists in dict
-            loss[loser] += 1
-        
-        zero_loss = sorted([k for k, v in loss.items() if v == 0])
-        one_loss = sorted([k for k, v in loss.items() if v == 1])
-        return [zero_loss, one_loss]
+        losses = defaultdict(int)
+        for w, l in matches:
+            losses[w]  # ensure winner tracked
+            losses[l] += 1
+        zero = sorted(k for k in losses if losses[k] == 0)
+        one = sorted(k for k in losses if losses[k] == 1)
+        return [zero, one]
