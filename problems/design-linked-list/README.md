@@ -1,0 +1,2 @@
+- **Core approach**: Uses a dummy head node to simplify edge cases for insertions/deletions at the front. Maintains a `size` variable for efficient index validation.
+- **Key edge cases**: Handles out-of-bounds indices gracefully by returning -1 for `get` or ignoring invalid operations for `add`/`delete`. Correctly manages empty list scenarios via size checks.
