@@ -1,0 +1,2 @@
+- **Core approach**: Track `start` and `end` of current range; when a number breaks consecutiveness (`!= end+1`), flush the range to result and reset.
+- **Edge cases**: Empty input → return `[]`; single element or isolated number → represented as `"x"` (no arrow); final range flushed after loop.
