@@ -1,2 +1,2 @@
-- **Core approach**: Two-pointer technique; a 'write' pointer tracks where to place the next unique element, comparing each read element against the previous.
-- **Edge cases**: Empty array returns 0; single element array skips the loop and returns 1.
+• Core approach: Two-pointer technique; pointer `i` tracks the last unique element’s position, pointer `j` iterates forward; when a new value is found, copy it to `i+1` and advance `i`.
+• Key edge cases: Empty array (returns 0); array with all identical elements (returns 1).
