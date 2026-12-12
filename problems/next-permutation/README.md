@@ -1,0 +1,4 @@
+- **Core approach**: Find the largest index i such that nums[i] < nums[i+1]; if no such i, reverse the array. Otherwise, find the largest j such that nums[j] > nums[i], swap and reverse the suffix starting at i+1.
+- **Key edge cases**: 
+  - Array already in descending order (e.g., [3,2,1]) → reverse to [1,2,3].
+  - Duplicate elements (e.g., [1,1,2]) → correctly identifies the next permutation.
