@@ -1,2 +1,2 @@
-- **Core approach**: Precompute `max(candies)` once, then for each child check if `candies[i] + extraCandies >= max_candies`.
-- **Key edge cases**: No special edge cases; works for any positive integer list.
+- **Core Approach**: Compute the maximum candies once, then check for each kid if adding `extraCandies` still meets or exceeds that max, using a list comprehension for conciseness.
+- **Key Edge Cases**: No special edge cases – the logic handles equal distributions and minimum values naturally.
