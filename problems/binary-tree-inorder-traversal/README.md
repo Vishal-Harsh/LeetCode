@@ -1,0 +1,2 @@
+- **Core Approach**: Standard recursive DFS inorder traversal (left → root → right).
+- **Edge Cases**: Empty tree (returns []); single node; deeply skewed trees (handled by recursion limit, not an issue for typical input sizes).
