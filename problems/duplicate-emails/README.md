@@ -1,0 +1,2 @@
+- Core approach: Group rows by email and filter with HAVING to keep emails with count > 1.
+- Key edge cases: NULL emails are grouped together; no duplicates simply yields an empty result.
