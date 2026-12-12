@@ -1,0 +1,2 @@
+- **Approach**: Uses a stack to maintain expected closing brackets. If a closing bracket has no matching top opening bracket, returns False. Validation completes only if stack is empty.
+- **Edge Cases**: Empty string returns True; unbalanced brackets (e.g., ")(" or "()(["") return False due to stack mismatch or leftover elements.
