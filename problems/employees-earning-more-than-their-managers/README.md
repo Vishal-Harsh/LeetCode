@@ -1,0 +1,2 @@
+- **Core approach**: Self-join the `Employee` table to pair each employee with their manager, then filter rows where the employee's salary exceeds the manager's.
+- **Edge cases**: Employees with no manager (`managerId IS NULL`) are naturally excluded by the `JOIN` condition; all valid comparisons assume salary values are non-null.
