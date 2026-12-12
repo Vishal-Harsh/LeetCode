@@ -1,0 +1,2 @@
+- **Core approach**: Binary search on the minimum daily capacity; for each candidate, greedily simulate shipping to count required days.
+- **Key edge cases**: Minimum capacity must be at least the heaviest single package; if only one package exists, low == high initially.
