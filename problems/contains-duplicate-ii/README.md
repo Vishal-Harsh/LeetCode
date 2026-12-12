@@ -1,0 +1,2 @@
+- Core approach: maintain a hash map of the most recent index where each value appeared; return True if the gap between current and previous index is ≤ k.
+- Key edge cases: identical consecutive elements (gap 0), and elements separated by exactly k positions.
