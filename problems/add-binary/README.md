@@ -1,2 +1,2 @@
-- **Core approach:** Convert binary strings to integers, add them, then convert the sum back to a binary string by stripping the '0b' prefix.
-- **Key edge cases:** Handles leading zeros and different-length inputs automatically through integer conversion.
+- Uses Python’s arbitrary-precision integers to sum the two binaries and converts back to a binary string via ````````.
+- Handles all valid input lengths; no special-length guard is needed. **Note:** LeetCode rejects ```````` in most interviews, so the canonical two-pointer method may be preferable there.
