@@ -1,3 +1,9 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        return (max(nums) - 1) * (max(nums[:len(nums)-1] if nums.index(max(nums)) == 0 else nums[1:]) - 1) if max(nums) != len(nums) else 0
+        a = b = 0
+        for x in nums:
+            if x > a:
+                b, a = a, x
+            elif x > b:
+                b = x
+        return (a-1)*(b-1)
