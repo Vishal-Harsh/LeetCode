@@ -1,2 +1,6 @@
-- **Core approach:** Convert the list to a set for O(1) membership checks. Iterate through each number; if it is the start of a consecutive sequence (n-1 not in set), traverse upward to find the chain length, updating the maximum.
-- **Key edge cases:** Empty input returns 0; duplicate numbers are ignored due to set conversion; non-consecutive numbers reset the chain implicitly by only starting from sequence heads.
+## Summary
+- **Core Approach**: Uses a set of unique numbers for O(1) lookups. Only starts counting from elements that are the beginning of a sequence (i.e., `x - 1` is not in the set). Then extends the sequence forward while the next number exists.
+- **Key Edge Cases**:
+  - Empty array → returns `0`.
+  - Duplicates are handled naturally by converting to a `set`.
+  - Single element → returns `1`.
