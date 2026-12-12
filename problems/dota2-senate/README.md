@@ -1,0 +1,4 @@
+- Simulates the voting round-by-round using two deques for Radiant and Dire senators.
+- Each senator's turn is simulated via their original index; winners get +n to simulate next round.
+- When one deque becomes empty, that party has lost.
+- Edge cases: all one party (immediate win) handled naturally by the while loop condition.
