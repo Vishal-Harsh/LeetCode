@@ -1,0 +1,2 @@
+- **Core approach**: Self-join the Weather table to compare each day's temperature with the previous day's temperature.
+- **Key edge cases**: Ensures only valid consecutive dates are compared using DATEDIFF; handles missing days by skipping non-consecutive entries.
