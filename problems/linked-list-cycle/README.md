@@ -1,2 +1,4 @@
-- **Core Approach:** Uses Floyd's Tortoise and Hare algorithm to detect cycles by advancing two pointers at different speeds (1 and 2 steps).
-- **Key Edge Cases:** Handles `None` input (no cycle) and linear lists (no cycle) safely by checking `fast and fast.next` before movement.
+- **Core approach:** Floyd's Tortoise and Hare algorithm using two pointers with different speeds to detect cycles.
+- **Key edge cases:** 
+  - `head` is `null` (trivially no cycle).
+  - No cycle (fast pointer reaches end).
