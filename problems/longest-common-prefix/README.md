@@ -1,0 +1,2 @@
+- **Core approach**: Iterate through each string and shrink the prefix from the first string until it matches the current string.
+- **Key edge cases**: Returns empty string if lists are empty or no common prefix is found (prefix becomes empty).
