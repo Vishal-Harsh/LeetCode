@@ -1,0 +1,2 @@
+- **Core Approach**: Uses recursive helper `mirror` to check if two subtrees are mirror images by comparing node values and cross-referencing left-right children. Checks if root exists to handle empty input.
+- **Key Edge Cases**: Handles `None` root and cases where one side is `None` while the other is not (asymmetric).
