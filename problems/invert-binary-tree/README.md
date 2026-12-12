@@ -1,0 +1,2 @@
+- **Core approach:** Recursively swap the left and right children at each node, then invert subtrees.
+- **Edge cases:** Empty tree (return None); single-node tree (swap has no effect); already inverted tree (still valid).
