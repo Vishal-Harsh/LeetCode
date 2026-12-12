@@ -2,8 +2,9 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
             return False
-        count = [0] * 26
-        for cs, ct in zip(s, t):
-            count[ord(cs) - 97] += 1
-            count[ord(ct) - 97] -= 1
-        return all(v == 0 for v in count)
+        d = {}
+        for i in s:
+            d[i] = d.get(i, 0) + 1
+        for i in t:
+            d[i] = d.get(i, 0) - 1
+        return all(v == 0 for v in d.values())
