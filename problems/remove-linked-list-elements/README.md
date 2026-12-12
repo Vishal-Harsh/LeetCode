@@ -1,0 +1,2 @@
+- **Core approach:** Use a dummy node to simplify head removal; iterate with a pointer to the previous node, skipping nodes with the target value.
+- **Key edge cases:** All nodes have the target value (dummy handles empty result); target appears at head (dummy covers); no matches (list unchanged).
