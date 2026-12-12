@@ -1,14 +1,13 @@
 class Solution:
     def reverseOnlyLetters(self, s: str) -> str:
-        a, b = list(s), len(s) - 1
         i, j = 0, len(s) - 1
+        s = list(s)
         while i < j:
-            if not a[i].isalpha():
+            while i < j and not s[i].isalpha():
                 i += 1
-                continue
-            if not a[j].isalpha():
+            while i < j and not s[j].isalpha():
                 j -= 1
-                continue
-            a[i], a[j] = a[j], a[i]
-            i, j = i + 1, j - 1
-        return ''.join(a)
+            s[i], s[j] = s[j], s[i]
+            i += 1
+            j -= 1
+        return ''.join(s)
