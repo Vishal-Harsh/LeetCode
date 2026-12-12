@@ -1,7 +1,7 @@
 class Solution:
     def reverseOnlyLetters(self, s: str) -> str:
-        i, j = 0, len(s) - 1
         s = list(s)
+        i, j = 0, len(s) - 1
         while i < j:
             while i < j and not s[i].isalpha():
                 i += 1
