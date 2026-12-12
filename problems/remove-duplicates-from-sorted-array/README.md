@@ -1,2 +1,2 @@
-• Core approach: Two-pointer technique; pointer `i` tracks the last unique element’s position, pointer `j` iterates forward; when a new value is found, copy it to `i+1` and advance `i`.
-• Key edge cases: Empty array (returns 0); array with all identical elements (returns 1).
+- **Core approach:** Two-pointer technique (slow/fast pointers). 'write' tracks the position for the next unique element, 'read' scans the array. Only overwrite and increment when a new unique value is found.
+- **Key edge cases:** Empty array → return 0; all elements identical → return 1.
