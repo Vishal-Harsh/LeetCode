@@ -1,2 +1,2 @@
-- **Core approach**: Slide a window of size `m` over `haystack` and compare to `needle`; return first matching index.
-- **Key edge cases**: Empty `needle` returns 0; no match returns -1.
+- **Core approach**: Uses Python's built-in `str.find()` method which efficiently searches for the substring and returns the index or -1 if not found.
+- **Edge cases**: Empty needle returns 0 as per problem specification; cases where needle is longer than haystack return -1.
