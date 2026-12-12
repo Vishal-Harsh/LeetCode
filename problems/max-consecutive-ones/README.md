@@ -1,2 +1,2 @@
-- Core approach: Track current consecutive 1s count and update the maximum on each 1.
-- Edge cases: Empty array (returns 0) or no 1s (returns 0) handled correctly.
+- **Core Approach**: Uses a sliding window counter to track the current run of 1s and a variable to store the maximum run found.
+- **Key Edge cases**: Empty arrays or arrays with only 0s correctly return 0 as the initial value of the max counter is 0 and the current counter resets on 0s.
