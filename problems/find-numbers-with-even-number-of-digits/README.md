@@ -1,0 +1,2 @@
+- **Core approach:** Convert each number to a string, count digits via length, and sum those with even length.
+- **Key edge cases:** Single-digit numbers (odd), leading zeros not in input, zero itself (1 digit, odd).
