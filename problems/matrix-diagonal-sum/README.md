@@ -1,0 +1,2 @@
+- **Core approach**: Sum elements on both the primary and anti-diagonals in a single pass. 
+- **Edge case handling**: If the matrix size is odd, the center element is counted twice, so it is subtracted once to correct the sum.
