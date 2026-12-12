@@ -1,13 +1,2 @@
-### Reverse Linked List Explanation
-
-- **Core Approach:
-
-  - Initialize `prev` to `None` and `curr` to head of list.
-  - Iterate until `curr` becomes null.
-  - Use a temporary pointer to save the next node before reversing current link.
-  - Shift `prev` and `curr` pointers forward at each iteration.
-
-- **Key Edge Cases:
-
-  - **Empty List**: When `head` is `None`, `prev` remains the initial value (`None`), returning correctly.
-  - **Single Node**: When only one node exists, `curr.next = prev` correctly makes it point to `None`. 
+- **Core approach**: Iteratively reverse pointers by traversing the list once; each node's `next` is redirected to its predecessor.
+- **Key edge cases**: Works for empty lists (`head is None`) and single-node lists, returning the correct head without special-casing.
