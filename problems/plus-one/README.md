@@ -1,2 +1,2 @@
-- **Core approach**: Iterate from right to left. Increment the first digit < 9 and return; otherwise, set digit to 0 and continue.
-- **Key edge cases**: All digits are 9 (e.g., [9,9] → [1,0,0]), handled by returning [1] + digits after the loop.
+- Core Approach: Iterate backwards, increment first non-9 digit and stop; reset trailing 9s to 0.
+- Key Edge Case: All 9s (e.g., [9,9,9]) requires prepending 1 and returning a new list.
