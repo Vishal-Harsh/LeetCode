@@ -1,2 +1,2 @@
-- **Approach**: Compute the overall maximum candy count once, then build a list of booleans by checking if each child's candies plus `extraCandies` meet or exceed that maximum.
-- **Edge Case**: Handles the standard case; assuming `candies` is non-empty per problem constraints.
+- **Core approach**: Precompute `max(candies)` once, then for each child check if `candies[i] + extraCandies >= max_candies`.
+- **Key edge cases**: No special edge cases; works for any positive integer list.
