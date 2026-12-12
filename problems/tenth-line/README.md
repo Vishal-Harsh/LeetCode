@@ -1,0 +1,2 @@
+- **Core approach**: Uses `sed -n '10p'` to suppress default output and print only the 10th line.
+- **Key edge cases**: Works correctly even if the file has fewer than 10 lines (outputs nothing).
