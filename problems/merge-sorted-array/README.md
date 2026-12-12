@@ -1,50 +1,18 @@
 ## Approach & Intuition
 
-The original solution takes a straightforward approach:
-1. Combine the valid elements from `nums1` (first `m` elements) and `nums2` (all `n` elements) into a temporary list `k`.
-2. Sort the combined list.
-3. Copy the sorted elements back into `nums1`.
-
-This approach is simple and correct, but not optimal for this problem. The optimal solution uses the two-pointer technique, leveraging the fact that `nums1` has extra space at the end (since `nums1` has length `m + n`). We can fill `nums1` from the end backwards, comparing the last unprocessed elements of both arrays and placing the larger one at the current position. This achieves O(m + n) time and O(1) space.
-
-However, as instructed, we keep the fundamental algorithm identical (combine, sort, copy back) while cleaning up the code for readability and best practices.
-
-### Optimized Alternative (for reference):
-```
-class Solution:
-    def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
-        # Use two pointers starting from the end of both arrays
-        i = m - 1
-        j = n - 1
-        k = m + n - 1
-        
-        while i >= 0 and j >= 0:
-            if nums1[i] > nums2[j]:
-                nums1[k] = nums1[i]
-                i -= 1
-            else:
-                nums1[k] = nums2[j]
-                j -= 1
-            k -= 1
-        
-        # Copy remaining elements from nums2 if any
-        while j >= 0:
-            nums1[k] = nums2[j]
-            j -= 1
-            k -= 1
-```
-This achieves O(m + n) time and O(1) space.
+This problem can be solved optimally by working backwards from the end of the merged array. Since `nums1` has enough space at the end (the zeros) to hold the merged result, we can fill it from right to left. By always comparing the largest remaining elements from both arrays and placing the larger one at the current position `k`, we avoid overwriting unprocessed elements in `nums1`. After one of the arrays is exhausted, any remaining elements in `nums2` (if any) are simply copied to the remaining positions in `nums1`. No additional array is needed since `nums1` is modified in-place.
 
 ## Complexity Summary
 
-- **Time Complexity (Original Algorithm)**: O((m+n) log(m+n)) due to sorting the combined list.
-- **Space Complexity (Original Algorithm)**: O(m+n) for the temporary list.
-- **Time Complexity (Optimal Algorithm)**: O(m + n) with the two-pointer approach.
-- **Space Complexity (Optimal Algorithm)**: O(1) extra space (in-place).
+- **Time Complexity:** O(m + n) — Each pointer `i` and `j` moves at most `m` and `n` steps respectively.
+- **Space Complexity:** O(1) — Only three integer pointers are used; no auxiliary data structures.
 
 ## Key Edge Cases Handled
 
-1. **n = 0**: `nums2` is empty, so we just sort the first `m` elements of `nums1`.
-2. **m = 0**: `nums1` has no initial elements, so we just copy and sort `nums2` into `nums1`.
-3. **Both arrays already sorted**: The merging process still works correctly.
-4. **Duplicate values**: Handled correctly by the sorting mechanism.
+1. **n = 0:** If `nums2` is empty, the first while loop may terminate, and the second loop is skipped since `j = n - 1 = -1`. The result is simply `nums1` unchanged.
+2. **m = 0:** If `nums1` has no valid elements, `i = -1`, so the first loop is skipped entirely. The second loop copies all of `nums2` into `nums1`.
+3. **All elements in `nums1` > all elements in `nums2`:** The first loop places all of `nums2`'s elements first (from the right), and the remaining `nums1` elements are already in place.
+4. **All elements in `nums2` > all elements in `nums1`:** The first loop places all of `nums1`'s elements (from the right), and the second loop copies the remaining `nums2` elements to the left positions.
+5. **Interleaved elements:** The standard case where elements from both arrays are mixed; the comparison ensures correct ordering.
+
+The algorithm guarantees that `nums1` is fully merged and sorted in-place after execution.
