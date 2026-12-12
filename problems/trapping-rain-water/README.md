@@ -1,0 +1,5 @@
+- **Core Approach**: Precompute the maximum height to the left and right of each bar. The water trapped at each index is the minimum of left and right maximums minus the current height.
+- **Key Edge Cases**:
+  - Empty array or single element: returns 0 (no water can be trapped).
+  - All bars decreasing or increasing: returns 0 (no valid container).
+  - Bars of equal height: correctly handles flat sections.
