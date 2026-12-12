@@ -1,2 +1,2 @@
-- **Core approach:** Use a hash map to store numbers seen so far; for each element, check if its complement (target - x) exists in the map.
-- **Key edge cases:** No valid pair exists (returns empty list); duplicates handled naturally by index tracking.
+- **Core Approach**: Use a hash map to store complements; for each number, check if the complement (target - x) has already been seen.
+- **Key Edge Cases**: If no pair is found, the loop exhausts `nums` and implicitly raises an exception (or returns `None`); assumed problem guarantees a valid solution.
