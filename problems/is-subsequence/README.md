@@ -1,2 +1,2 @@
-- **Core approach**: Two pointers — iterate through `t`, advance `i` in `s` when characters match, stopping early if all of `s` matched.
-- **Key edge cases**: Empty `s` returns true; `s` longer than `t` returns false; characters in `s` not present in `t` result in false.
+- **Core approach**: Two-pointer technique; iterate through t and advance the pointer in s only when a match occurs.
+- **Edge cases**: Empty s returns True; if s is longer than t, loop exits early and returns False correctly.
