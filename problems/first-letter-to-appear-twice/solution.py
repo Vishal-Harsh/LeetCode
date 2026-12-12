@@ -1,8 +1,8 @@
 class Solution:
     def repeatedCharacter(self, s: str) -> str:
         seen = set()
-        for c in s:
-            if c in seen:
-                return c
-            seen.add(c)
-        return ""
+        for ch in s:
+            if ch in seen:
+                return ch
+            seen.add(ch)
+        return ''  # Fallback (problem guarantees a result)
