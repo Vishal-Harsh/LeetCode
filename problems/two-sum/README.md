@@ -1,2 +1,4 @@
-- **Core approach**: Use a hash map to store previously seen numbers and their indices. For each number, check if its complement (target - nums[i]) exists in the map.
-- **Key edge cases**: Handles arbitrary input sizes; returns empty list if no valid pair exists (though problem guarantees one).
+- Uses a hash map to store number-to-index mappings for O(1) lookup.
+- For each number, checks if its complement (target - num) exists in the map.
+- Returns immediately upon finding a valid pair; no additional passes needed.
+- Edge case guaranteed by problem constraints: exactly one valid pair exists, no duplicate usage (handled naturally by single-pass logic).
