@@ -1,0 +1,2 @@
+- **Core approach**: Two-pointer technique starting from both ends; area is computed using the shorter line and width between pointers. Move the pointer at the shorter line inward, since that can only reduce the height, so moving the other would not improve area.
+- **Edge cases**: (1) All lines same height → still works; (2) n<2 (won't occur per constraints); (3) one strictly-monotonic side.
