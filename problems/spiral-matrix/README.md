@@ -1,0 +1,4 @@
+- **Core approach**: Bounded boundary technique. Maintain `top`, `bottom`, `left`, and `right` pointers to define the current spiral perimeter. Iterate around the perimeter in four directions (top row -> right col -> bottom row -> left col), shrinking the boundaries after each pass.
+- **Key edge cases**: 
+  - Single row or single column matrices (handled by the `if` checks after the right and bottom passes to prevent double-visiting elements or out-of-bounds access).
+  - Empty matrix (handled by initial check).
