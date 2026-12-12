@@ -7,7 +7,7 @@ class Solution:
         while tickets[k] > 0:
             front = q.popleft()
             tickets[front] -= 1
+            turns += 1
             if tickets[front] > 0:
                 q.append(front)
-            turns += 1
         return turns
