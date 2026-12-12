@@ -1,0 +1,2 @@
+- **Core approach**: Subtract the count of odds up to `low-1` from odds up to `high`; odds in [0,n] = (n+1)//2.
+- **Key edge cases**: Works for `low == high`; handles both odd/even bounds correctly.
