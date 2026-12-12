@@ -1,0 +1,2 @@
+- **Core approach**: Self-join keeps the smallest id for each email and deletes newer (larger id) rows.
+- **Edge cases**: No effect when all emails are unique; handles multiple duplicates by retaining the lowest id.
