@@ -1,3 +1,2 @@
-- **Core approach**: Use a hash map to record `index` of each number as we iterate. For each `num`, check if its complement (`target - num`) already exists in the map. If yes, return the stored index together with the current index. This guarantees O(n) instead of O(n²).
-
-- **Key edge cases**: Works for negative numbers and large values; relies on the problem constraint that exactly one valid pair exists, so returning on the first hit is safe. The standard hash-map solution also automatically avoids reusing the same index.
+- **Core approach**: Use a hash map to store complements (target - num) and their indices. For each element, check if its complement already exists in the map, returning indices if found.
+- **Key edge cases**: Assumes exactly one solution exists and the same element cannot be used twice (handled naturally by checking map before inserting current element).
