@@ -1,2 +1,3 @@
-- **Core approach**: Iterate through each string and shrink the prefix from the first string until it matches the current string.
-- **Key edge cases**: Returns empty string if lists are empty or no common prefix is found (prefix becomes empty).
+- Compare the first string's characters against all others slice-wise
+- Early exit on first mismatch by returning substring of first string
+- Handles empty list and empty string cases
